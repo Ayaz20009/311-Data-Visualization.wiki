@@ -3,7 +3,7 @@
 * Joseph Park
 * Ayaz Shah
 * Shassan
-
+___
 ### Background and Motivation
 
 Since the creation of New York City’s open data law (Local Law 11 of 2012), the growing amount of data that is publicly recorded has burgeoned. And while the open data movement has made the data more accessible, interpreting it has not been any easier. According to Fast.Co Design, a business media brand, as quoted from this article, “… there wasn’t a tool to generate broad, location-based insights for people at the top”. As a result, a new dashboard was created for the Mayor’s Office in January of 2017. However the dashboard is not available for public use, and it is in this context that we believe we can offer our services to bridge this gap for those interested in exploring this data. 
@@ -36,7 +36,7 @@ Since the main purpose of this project is to discover the unknown, we want to be
 The following must-have features are subject to change
 * Heatmap
 * Filtering/Aggregate options
-
+___
 ### Project Schedule
 
 * April 7 - Create static visualizations that are of interest
