@@ -1,4 +1,3 @@
-## 311 project proposal
 ### Members
 * Si Mai
 * Joseph Park
