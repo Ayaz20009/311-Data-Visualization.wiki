@@ -2,7 +2,7 @@
 * Si Mai
 * Joseph Park
 * Ayaz Shah
-* Shassan
+* Sharfaraz Hassan
 ___
 ### Background and Motivation
 
